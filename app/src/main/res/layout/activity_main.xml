@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/app_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📚 Моё расписание"
+            android:textColor="@color/widget_text"
+            android:textSize="27sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Добавь виджет на главный экран: зажми пустое место на рабочем столе → Виджеты → Моё расписание. Он сам выберет день недели и покажет текущий урок, перемену и следующий предмет."
+            android:textColor="@color/widget_muted"
+            android:textSize="15sp"
+            android:lineSpacingExtra="4dp" />
+
+        <TextView
+            android:id="@+id/tv_permission_info"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="26dp"
+            android:background="@drawable/bg_info_card"
+            android:padding="16dp"
+            android:textColor="@color/widget_text"
+            android:textSize="14sp"
+            android:text="Проверка обновления таймера…" />
+
+        <Button
+            android:id="@+id/btn_exact_alarm"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="Разрешить точное обновление" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Экран блокировки"
+            android:textColor="@color/widget_text"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Можно показывать текущее расписание как постоянное уведомление. На экране блокировки оно появится, если в настройках телефона разрешён показ уведомлений и их содержимого."
+            android:textColor="@color/widget_muted"
+            android:textSize="13sp" />
+
+        <Button
+            android:id="@+id/btn_lock_notification"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Включить карточку на блокировке" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Время уроков"
+            android:textColor="@color/widget_text"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:lineSpacingExtra="5dp"
+            android:text="1 · 08:00–08:40\n2 · 08:45–09:25\n3 · 09:30–10:10\n4 · 10:20–11:00\n5 · 11:05–11:45\n6 · 11:50–12:30\n7 · 12:35–13:15"
+            android:textColor="@color/widget_muted"
+            android:textSize="15sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="26dp"
+            android:text="Если на фото были переставлены дни недели или предметы, их можно изменить в ScheduleData.kt. На исходном фото не видны заголовки дней; пять блоков перенесены сверху вниз как Пн–Пт. В пятницу оставлены 6 уроков, потому что на фото видны только 6."
+            android:textColor="@color/widget_muted"
+            android:textSize="12sp" />
+    </LinearLayout>
+</ScrollView>
