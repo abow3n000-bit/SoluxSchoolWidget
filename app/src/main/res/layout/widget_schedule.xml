@@ -71,17 +71,14 @@
         android:textSize="14sp"
         android:textStyle="bold" />
 
-    <ProgressBar
-        android:id="@+id/widget_progress"
-        style="?android:attr/progressBarStyleHorizontal"
+    <TextView
+        android:id="@+id/widget_progress_text"
         android:layout_width="match_parent"
-        android:layout_height="5dp"
-        android:layout_marginTop="8dp"
-        android:indeterminate="false"
-        android:max="100"
-        android:progress="55"
-        android:progressTint="@color/widget_progress"
-        android:progressBackgroundTint="@color/widget_track" />
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:text=""
+        android:textColor="@color/widget_muted"
+        android:textSize="10sp" />
 
     <View
         android:layout_width="match_parent"

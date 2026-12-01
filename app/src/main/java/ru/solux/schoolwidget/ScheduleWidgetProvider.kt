@@ -57,8 +57,8 @@ object ScheduleWidgetUpdater {
         views.setTextViewText(R.id.widget_teacher, state.teacher)
         views.setTextViewText(R.id.widget_timer, state.timerText)
         views.setTextViewText(R.id.widget_next, state.nextText)
-        views.setProgressBar(R.id.widget_progress, 100, state.progress, false)
-        views.setViewVisibility(R.id.widget_progress, if (state.showProgress) View.VISIBLE else View.GONE)
+        views.setTextViewText(R.id.widget_progress_text, if (state.showProgress) "📊 ${state.progress}% урока" else "")
+        views.setViewVisibility(R.id.widget_progress_text, if (state.showProgress) View.VISIBLE else View.GONE)
 
         val openIntent = Intent(context, MainActivity::class.java)
         val openPendingIntent = PendingIntent.getActivity(
